@@ -1,0 +1,20 @@
+# All settings live here; no paths, URLs or thresholds are hard-coded in src/.
+years: {start: 2004, end: 2024}
+thresholds: {max_fill_gap_years: 2, share_min: 95, share_max: 105, source_diff_pct: 5, fuzzy_name: 0.76}
+http: {timeout: 120, retries: 3, delay_seconds: 1.0}
+paths: {raw: data/raw, interim: data/interim, rejected: data/rejected, final: data/final, reports: reports, figures: reports/figures, log: logs/pipeline.log}
+owid:
+  data: https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv
+  codebook: https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv
+ember:                                    # original publisher, used to trace one OWID number
+  url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
+  trace: {iso3: EGY, country: Egypt, year: 2022}
+eia:
+  url: https://api.eia.gov/v2/international/data/
+  page_length: 100                        # small page so offset paging is really exercised
+  generation: {activityId: "12", productId: "2"}
+  capacity: {activityId: "7", productId: "2"}
+kapsarc:
+  url: https://datasource.kapsarc.org/api/explore/v2.1/catalog/datasets/electricity-tariffs-per-sector-and-consumption-slab/records
+  slab: "1-1000"
+countries: {EGY: Egypt, DZA: Algeria, BHR: Bahrain, IRN: Iran, IRQ: Iraq, ISR: Israel, JOR: Jordan, KWT: Kuwait, LBN: Lebanon, LBY: Libya, MAR: Morocco, OMN: Oman, QAT: Qatar, SAU: Saudi Arabia, SYR: Syria, TUN: Tunisia, ARE: United Arab Emirates, YEM: Yemen, TUR: Turkey}

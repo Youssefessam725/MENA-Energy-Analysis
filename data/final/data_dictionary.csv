@@ -1,0 +1,93 @@
+file,column,description,unit,dtype,missing_pct
+country_year_summary.csv,country_name,Country name (reference list),text,str,0.0
+country_year_summary.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+country_year_summary.csv,year,"Calendar year, join key",year,int64,0.0
+country_year_summary.csv,period_end_date,31 December of the year,ISO date,str,0.0
+country_year_summary.csv,electricity_generation_twh,electricity generation twh,TWh,float64,0.0
+country_year_summary.csv,electricity_demand_twh,electricity demand twh,TWh,float64,0.0
+country_year_summary.csv,electricity_demand_per_capita_kwh,electricity demand per capita kwh,kWh/person,float64,0.0
+country_year_summary.csv,electricity_generation_per_capita_kwh,electricity generation per capita kwh,kWh/person,float64,0.0
+country_year_summary.csv,fossil_electricity_twh,fossil electricity twh,TWh,float64,0.0
+country_year_summary.csv,renewables_electricity_twh,renewables electricity twh,TWh,float64,0.0
+country_year_summary.csv,low_carbon_electricity_twh,low carbon electricity twh,TWh,float64,0.0
+country_year_summary.csv,fossil_share_elec,fossil share elec,%,float64,0.0
+country_year_summary.csv,renewables_share_elec,renewables share elec,%,float64,0.0
+country_year_summary.csv,mix_share_sum_pct,Sum of mutually exclusive shares,%,float64,0.0
+country_year_summary.csv,share_sum_status,Result of the 95-105% check,label,str,0.0
+country_year_summary.csv,any_imputed,Row has an interpolated value,bool,bool,0.0
+country_year_summary.csv,imputed_indicators,Columns interpolated in this row,text,float64,100.0
+country_year_summary.csv,eia_twh,"Generation, EIA converted to TWh",TWh,float64,0.0
+country_year_summary.csv,pct_diff,|OWID - EIA| / mean of both x 100,%,float64,0.0
+country_year_summary.csv,diff_over_5pct,pct_diff above threshold,bool,bool,0.0
+country_year_summary.csv,tariff_value_sar,"Published tariff, denominator unspecified",SAR,float64,94.99
+electricity_mix_long.csv,country_name,Country name (reference list),text,str,0.0
+electricity_mix_long.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+electricity_mix_long.csv,year,"Calendar year, join key",year,int64,0.0
+electricity_mix_long.csv,period_end_date,31 December of the year,ISO date,str,0.0
+electricity_mix_long.csv,share_sum_status,Result of the 95-105% check,label,str,0.0
+electricity_mix_long.csv,energy_source,Energy source,text,str,0.0
+electricity_mix_long.csv,share_percent,Share of generation,%,float64,0.0
+mena_electricity_dataset.csv,country_name,Country name (reference list),text,str,0.0
+mena_electricity_dataset.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+mena_electricity_dataset.csv,year,"Calendar year, join key",year,int64,0.0
+mena_electricity_dataset.csv,electricity_generation_twh,electricity generation twh,TWh,float64,0.0
+mena_electricity_dataset.csv,electricity_demand_twh,electricity demand twh,TWh,float64,0.0
+mena_electricity_dataset.csv,fossil_electricity_twh,fossil electricity twh,TWh,float64,0.0
+mena_electricity_dataset.csv,renewables_electricity_twh,renewables electricity twh,TWh,float64,0.0
+mena_electricity_dataset.csv,low_carbon_electricity_twh,low carbon electricity twh,TWh,float64,0.0
+mena_electricity_dataset.csv,electricity_generation_per_capita_kwh,electricity generation per capita kwh,kWh/person,float64,0.0
+mena_electricity_dataset.csv,population,Population,persons,float64,0.0
+mena_electricity_dataset.csv,fossil_share_elec,fossil share elec,%,float64,0.0
+mena_electricity_dataset.csv,renewables_share_elec,renewables share elec,%,float64,0.0
+mena_electricity_dataset.csv,low_carbon_share_elec,low carbon share elec,%,float64,0.0
+mena_electricity_dataset.csv,coal_share_elec,coal share elec,%,float64,0.0
+mena_electricity_dataset.csv,oil_share_elec,oil share elec,%,float64,0.0
+mena_electricity_dataset.csv,gas_share_elec,gas share elec,%,float64,0.0
+mena_electricity_dataset.csv,nuclear_share_elec,nuclear share elec,%,float64,0.0
+mena_electricity_dataset.csv,hydro_share_elec,hydro share elec,%,float64,10.53
+mena_electricity_dataset.csv,solar_share_elec,solar share elec,%,float64,0.0
+mena_electricity_dataset.csv,wind_share_elec,wind share elec,%,float64,0.0
+mena_electricity_dataset.csv,biofuel_share_elec,biofuel share elec,%,float64,0.0
+mena_electricity_dataset.csv,other_renewables_share_elec,other renewables share elec,%,float64,0.0
+mena_electricity_dataset.csv,other_renewables_share_elec_exc_biofuel,other renewables share elec exc biofuel,,float64,21.05
+mena_electricity_dataset.csv,electricity_demand_per_capita_kwh,electricity demand per capita kwh,kWh/person,float64,0.0
+mena_electricity_dataset.csv,imputed_indicators,Columns interpolated in this row,text,float64,100.0
+mena_electricity_dataset.csv,any_imputed,Row has an interpolated value,bool,bool,0.0
+mena_electricity_dataset.csv,mix_share_sum_pct,Sum of mutually exclusive shares,%,float64,0.0
+mena_electricity_dataset.csv,share_sum_status,Result of the 95-105% check,label,str,0.0
+mena_electricity_dataset.csv,period_end_date,31 December of the year,ISO date,str,0.0
+owid_eia_full_merge.csv,country_name,Country name (reference list),text,str,0.0
+owid_eia_full_merge.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+owid_eia_full_merge.csv,year,"Calendar year, join key",year,int64,0.0
+owid_eia_full_merge.csv,owid_twh,"Generation, OWID",TWh,float64,0.0
+owid_eia_full_merge.csv,eia_twh,"Generation, EIA converted to TWh",TWh,float64,0.0
+owid_eia_full_merge.csv,merge_status,Matched / OWID only / EIA only,label,str,0.0
+owid_eia_full_merge.csv,abs_diff_twh,|OWID - EIA|,TWh,float64,0.0
+owid_eia_full_merge.csv,pct_diff,|OWID - EIA| / mean of both x 100,%,float64,0.0
+owid_eia_full_merge.csv,diff_over_5pct,pct_diff above threshold,bool,bool,0.0
+owid_eia_source_comparison.csv,country_name,Country name (reference list),text,str,0.0
+owid_eia_source_comparison.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+owid_eia_source_comparison.csv,year,"Calendar year, join key",year,int64,0.0
+owid_eia_source_comparison.csv,owid_twh,"Generation, OWID",TWh,float64,0.0
+owid_eia_source_comparison.csv,eia_twh,"Generation, EIA converted to TWh",TWh,float64,0.0
+owid_eia_source_comparison.csv,merge_status,Matched / OWID only / EIA only,label,str,0.0
+owid_eia_source_comparison.csv,abs_diff_twh,|OWID - EIA|,TWh,float64,0.0
+owid_eia_source_comparison.csv,pct_diff,|OWID - EIA| / mean of both x 100,%,float64,0.0
+owid_eia_source_comparison.csv,diff_over_5pct,pct_diff above threshold,bool,bool,0.0
+residential_electricity_prices.csv,country_name,Country name (reference list),text,str,0.0
+residential_electricity_prices.csv,iso3,"ISO 3166-1 alpha-3, join key",code,str,0.0
+residential_electricity_prices.csv,year,"Calendar year, join key",year,int64,0.0
+residential_electricity_prices.csv,sector,Tariff sector,text,str,0.0
+residential_electricity_prices.csv,consumption_slab,Tariff slab,kWh,str,0.0
+residential_electricity_prices.csv,tariff_value_sar,"Published tariff, denominator unspecified",SAR,float64,0.0
+wikipedia_candidates.csv,country_name,Country name (reference list),text,str,0.0
+wikipedia_candidates.csv,source_url,Page URL,url,str,0.0
+wikipedia_candidates.csv,quantity,capacity or energy,label,str,0.0
+wikipedia_candidates.csv,raw_value,Number as written on the page,see raw_unit,float64,0.0
+wikipedia_candidates.csv,raw_unit,Unit as written,text,str,0.0
+wikipedia_candidates.csv,value_mw,Capacity,MW,float64,88.98
+wikipedia_candidates.csv,value_twh,Energy,TWh,float64,11.02
+wikipedia_candidates.csv,year_start,First year parsed,year,int64,0.0
+wikipedia_candidates.csv,year_end,Last year parsed,year,int64,0.0
+wikipedia_candidates.csv,row_text,"Source table row, footnotes removed",text,str,0.0
+wikipedia_candidates.csv,validation_status,Wikipedia values are unverified candidates,label,str,0.0

@@ -1,0 +1,21 @@
+column,raw OWID rows (all areas),cleaned MENA panel
+electricity_generation_twh,16.732751784298173,0.0
+renewables_electricity_twh,16.732751784298173,0.0
+low_carbon_electricity_twh,16.732751784298173,0.0
+renewables_share_elec,17.081681205392545,0.0
+low_carbon_share_elec,17.081681205392545,0.0
+solar_share_elec,17.129262490087232,0.0
+other_renewables_share_elec,17.33544805709754,0.0
+fossil_electricity_twh,18.065027755749405,0.0
+hydro_share_elec,18.3187946074544,10.526315789473683
+fossil_share_elec,18.413957176843777,0.0
+oil_share_elec,18.42981760507534,0.0
+nuclear_share_elec,19.175257731958766,0.0
+wind_share_elec,19.318001586042826,0.0
+coal_share_elec,19.49246629659001,0.0
+gas_share_elec,20.76130055511499,0.0
+electricity_demand_twh,21.06264869151467,0.0
+biofuel_share_elec,21.839809674861222,0.0
+population,23.37827121332276,0.0
+electricity_generation_per_capita_kwh,25.05947660586836,0.0
+other_renewables_share_elec_exc_biofuel,29.896907216494846,21.052631578947366

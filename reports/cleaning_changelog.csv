@@ -1,0 +1,41 @@
+step,column,rule,rows_affected,example_before,example_after
+filter,row,reject: outside study period,17072,ASEAN (Ember),moved to data/rejected/owid_rejected.csv
+filter,row,reject: country not in reference list,4191,Afghanistan,moved to data/rejected/owid_rejected.csv
+filter,row,reject: regional or income aggregate,1715,ASEAN (Ember),moved to data/rejected/owid_rejected.csv
+derive,electricity_demand_per_capita_kwh,demand_twh * 1e9 / population,399,,
+invalid values,electricity_generation_twh,negative / share>100 -> missing,0,,
+invalid values,electricity_demand_twh,negative / share>100 -> missing,0,,
+invalid values,fossil_electricity_twh,negative / share>100 -> missing,0,,
+invalid values,renewables_electricity_twh,negative / share>100 -> missing,0,,
+invalid values,low_carbon_electricity_twh,negative / share>100 -> missing,0,,
+invalid values,electricity_generation_per_capita_kwh,negative / share>100 -> missing,0,,
+invalid values,population,negative / share>100 -> missing,0,,
+invalid values,fossil_share_elec,negative / share>100 -> missing,0,,
+invalid values,renewables_share_elec,negative / share>100 -> missing,0,,
+invalid values,low_carbon_share_elec,negative / share>100 -> missing,0,,
+invalid values,coal_share_elec,negative / share>100 -> missing,0,,
+invalid values,oil_share_elec,negative / share>100 -> missing,0,,
+invalid values,gas_share_elec,negative / share>100 -> missing,0,,
+invalid values,nuclear_share_elec,negative / share>100 -> missing,0,,
+invalid values,hydro_share_elec,negative / share>100 -> missing,0,,
+invalid values,solar_share_elec,negative / share>100 -> missing,0,,
+invalid values,wind_share_elec,negative / share>100 -> missing,0,,
+invalid values,biofuel_share_elec,negative / share>100 -> missing,0,,
+invalid values,other_renewables_share_elec,negative / share>100 -> missing,0,,
+invalid values,other_renewables_share_elec_exc_biofuel,negative / share>100 -> missing,0,,
+invalid values,electricity_demand_per_capita_kwh,negative / share>100 -> missing,0,,
+gap fill,electricity_generation_twh,"linear, internal gaps <= 2 years",0,,
+gap fill,electricity_demand_twh,"linear, internal gaps <= 2 years",0,,
+gap fill,fossil_electricity_twh,"linear, internal gaps <= 2 years",0,,
+gap fill,renewables_electricity_twh,"linear, internal gaps <= 2 years",0,,
+gap fill,low_carbon_electricity_twh,"linear, internal gaps <= 2 years",0,,
+gap fill,electricity_generation_per_capita_kwh,"linear, internal gaps <= 2 years",0,,
+gap fill,electricity_demand_per_capita_kwh,"linear, internal gaps <= 2 years",0,,
+unit conversion,eia value,value * TO_TWH[unit],399,53.1853 BKWH,53.1853 TWh
+name matching,country_name,fuzzy >= 0.76,1,Turkiye,Turkey
+text cleaning,wikipedia cells,remove [n] footnote markers,1013,"3,200 MW[12]","3,200 MW"
+unit conversion,value_mw,GW * 1000 -> MW,2,1.5 GW,1500 MW
+filter,wikipedia value,reject: duplicate extraction,75,,
+filter,wikipedia value,reject: no year found,63,,
+filter,wikipedia value,reject: future or planned year,4,,
+transform,share columns,"wide -> long (country, year, source)",3465,,

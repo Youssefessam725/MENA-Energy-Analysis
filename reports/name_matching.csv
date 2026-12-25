@@ -1,0 +1,20 @@
+eia_name,matched_to,method,score
+Algeria,Algeria,exact,1.0
+Bahrain,Bahrain,exact,1.0
+Egypt,Egypt,exact,1.0
+Iran,Iran,exact,1.0
+Iraq,Iraq,exact,1.0
+Israel,Israel,exact,1.0
+Jordan,Jordan,exact,1.0
+Kuwait,Kuwait,exact,1.0
+Lebanon,Lebanon,exact,1.0
+Libya,Libya,exact,1.0
+Morocco,Morocco,exact,1.0
+Oman,Oman,exact,1.0
+Qatar,Qatar,exact,1.0
+Saudi Arabia,Saudi Arabia,exact,1.0
+Syria,Syria,exact,1.0
+Tunisia,Tunisia,exact,1.0
+Turkiye,Turkey,fuzzy,0.769
+United Arab Emirates,United Arab Emirates,exact,1.0
+Yemen,Yemen,exact,1.0

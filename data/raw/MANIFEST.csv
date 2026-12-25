@@ -1,0 +1,25 @@
+file,source_url,retrieved_at_utc,sha256,rows,notes
+2026-12-25_owid_energy.csv,https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv,2026-12-25T07:43:59+00:00,266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76,,OWID energy dataset
+2026-12-25_owid_codebook.csv,https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv,2026-12-25T07:43:59+00:00,3cc9b7db0d921496e2988568ce3aee5ed41f50431dd234a0663b5f0a4b2e32bb,,OWID codebook
+2026-12-25_eia_generation_pages.json,https://api.eia.gov/v2/international/data/,2026-12-25T07:47:54+00:00,5387a037d37bdd7e08ff57ba3c5804dfa4a10c84f721bfb6fc7514d53ddf1ae4,399,"offset paging, {'activityId': '12', 'productId': '2'}"
+2026-12-25_eia_capacity_pages.json,https://api.eia.gov/v2/international/data/,2026-12-25T07:50:32+00:00,23118c130cd239f66b08a496c5741e1323654fc976e4352e97385c5a1f2e4b22,399,"offset paging, {'activityId': '7', 'productId': '2'}"
+2026-12-25_wiki_egypt.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Egypt,2026-12-25T07:50:33+00:00,92c64890e69ae29b19a36dddc92ab4964737ffae064cfd1bf48b773674c882ae,,Wikipedia HTML snapshot
+2026-12-25_wiki_algeria.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Algeria,2026-12-25T07:50:34+00:00,f61af5d397fcd82c0aecf419403f38494cf3905205476f39691bd5fdfd7f20a7,,Wikipedia HTML snapshot
+2026-12-25_wiki_bahrain.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Bahrain,2026-12-25T07:50:35+00:00,8eea0563a5f05e7e640d184c546ddb84ce278df01e2c5428dbbe06724a203806,,Wikipedia HTML snapshot
+2026-12-25_wiki_iran.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Iran,2026-12-25T07:50:37+00:00,e97227ff5aade3c887ef0eb3cf8be9ee9b9ac43e9667a0c30bdb1ad42955692a,,Wikipedia HTML snapshot
+2026-12-25_wiki_iraq.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Iraq,2026-12-25T07:50:38+00:00,4d2208b0b078896430f5f9233964557480e44b27c17f15de5071bb9b0f6c9fbc,,Wikipedia HTML snapshot
+2026-12-25_wiki_israel.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Israel,2026-12-25T07:50:39+00:00,77dd0ccbfa74fc0e56d6681092c3d81a1827f4a4d9d567137d2084274e56eaf5,,Wikipedia HTML snapshot
+2026-12-25_wiki_jordan.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Jordan,2026-12-25T07:50:41+00:00,1a62fbe8a184564a0a773e8649df65a545ea0972473c0ec12a6483ece6981f30,,Wikipedia HTML snapshot
+2026-12-25_wiki_kuwait.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Kuwait,2026-12-25T07:50:42+00:00,b7ff9c7e13036c319ab3ba42dc289900430ea04c865103a290e48eefa3737e08,,Wikipedia HTML snapshot
+2026-12-25_wiki_lebanon.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Lebanon,2026-12-25T07:50:43+00:00,8857df4e72340cc82d1c9b8db44a2c34457f31c3a6830532fe511009a7595713,,Wikipedia HTML snapshot
+2026-12-25_wiki_libya.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Libya,2026-12-25T07:50:44+00:00,7affb2e94656f5af8f66e72f441893d07c16f45418ce8cd7bbb169ca64e5ca5a,,Wikipedia HTML snapshot
+2026-12-25_wiki_oman.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Oman,2026-12-25T07:50:47+00:00,83989af954525e8c9043b88c875f08026734814d88d2d11cb481059e20833f64,,Wikipedia HTML snapshot
+2026-12-25_wiki_qatar.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Qatar,2026-12-25T07:50:49+00:00,5f4548786f55787ecfef4f10ccdcafe399727af8bdaa91a34914378ade60929f,,Wikipedia HTML snapshot
+2026-12-25_wiki_saudi_arabia.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Saudi_Arabia,2026-12-25T07:50:50+00:00,ad3ceb9f55d3b6411fc11faaa648d046f64dbea7055853fa343de91722b7d867,,Wikipedia HTML snapshot
+2026-12-25_wiki_syria.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Syria,2026-12-25T07:50:51+00:00,fcd98cc000ab15fdc6b697afbaf971cf86f6576330389264656123a992ff271f,,Wikipedia HTML snapshot
+2026-12-25_wiki_tunisia.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Tunisia,2026-12-25T07:50:53+00:00,eff2f219133241204543243b3197c74fd9be75e189f8531c01ab628590c9778e,,Wikipedia HTML snapshot
+2026-12-25_wiki_united_arab_emirates.html,https://en.wikipedia.org/wiki/Electricity_sector_in_the_United_Arab_Emirates,2026-12-25T07:50:54+00:00,5f884e7461471ccfc252cc9595489af51905436cbe81ba94ea5a2e32acdace59,,Wikipedia HTML snapshot
+2026-12-25_wiki_yemen.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Yemen,2026-12-25T07:50:55+00:00,75c6b347bdf00417ef55dcd1b7fc8d0143266dc4801b0c72a0fbde9fdb30bea2,,Wikipedia HTML snapshot
+2026-12-25_wiki_turkey.html,https://en.wikipedia.org/wiki/Electricity_sector_in_Turkey,2026-12-25T07:50:57+00:00,91807f509049f57d07cdfa3f2edb4f303dadd449326291740de185306d811ac7,,Wikipedia HTML snapshot
+2026-12-25_kapsarc_tariffs.json,https://datasource.kapsarc.org/api/explore/v2.1/catalog/datasets/electricity-tariffs-per-sector-and-consumption-slab/records,2026-12-25T07:51:38+00:00,814552e3b8deb4b842db6779390674f43edaedca640ae6cb73515f52d14d57d0,2750,
+2026-12-25_ember_yearly.csv,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv,2026-12-25T07:51:41+00:00,130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81,,"Ember, for the discovery trace"

@@ -1,0 +1,11 @@
+{
+  "iso3": "EGY",
+  "country": "Egypt",
+  "year": 2022,
+  "owid_value_twh": 216.72,
+  "owid_unit": "terawatt-hours (TWh)",
+  "owid_cited_sources": "Ember - Yearly Electricity Data Europe (2026) [https://ember-energy.org/data/yearly-electricity-data/]; Ember - Yearly Electricity Data (2026) [https://ember-energy.org/data/yearly-electricity-data/]; Energy Institute - Statistical Review of World Energy (2025) [https://www.energyinst.org/statistical-review/]",
+  "original_value_twh": 217.65,
+  "status": "CONFIRMED",
+  "pct_difference": 0.427
+}
